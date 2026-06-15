@@ -1,0 +1,5 @@
+[2026-06-12 15:10:37] RuntimeException: Atualize o banco antes de cadastrar categorias: execute php scripts/atualizar-banco.php. em /app/loja/admin/scrubs/create.php:29
+[2026-06-13 22:10:54] RuntimeException: Atualize o banco antes de cadastrar categorias: execute php scripts/atualizar-banco.php. em /home/vol19_2/infinityfree.com/if0_41620435/ksascrub.lovestoblog.com/htdocs/admin/scrubs/create.php:29
+[2026-06-13 22:12:23] RuntimeException: Atualize o banco antes de cadastrar categorias: execute php scripts/atualizar-banco.php. em /home/vol19_2/infinityfree.com/if0_41620435/ksascrub.lovestoblog.com/htdocs/admin/scrubs/create.php:29
+[2026-06-13 22:15:38] RuntimeException: Atualize o banco antes de cadastrar categorias: execute php scripts/atualizar-banco.php. em /home/vol19_2/infinityfree.com/if0_41620435/ksascrub.lovestoblog.com/htdocs/admin/scrubs/create.php:29
+[2026-06-14 10:09:18] RuntimeException: Atualize o banco antes de cadastrar categorias: execute php scripts/atualizar-banco.php. em /home/vol19_2/infinityfree.com/if0_41620435/ksascrub.lovestoblog.com/htdocs/admin/scrubs/create.php:29

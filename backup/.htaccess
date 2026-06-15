@@ -1,0 +1,5 @@
+Options -Indexes
+DirectoryIndex index.php
+<FilesMatch "^(\.env|README\.md|php\.ini\.example)$">
+    Require all denied
+</FilesMatch>
